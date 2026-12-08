@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">EdgePress</string>
+    <string name="accessibility_service_name">EdgePress — анимация боковых кнопок</string>
+    <string name="accessibility_description">Показывает короткую анимацию боковой кнопки при нажатии клавиш громкости. Содержимое экрана не считывается.</string>
+</resources>
