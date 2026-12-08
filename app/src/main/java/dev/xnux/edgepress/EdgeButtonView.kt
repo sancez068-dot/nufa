@@ -48,7 +48,7 @@ class EdgeButtonView(context: Context) : View(context) {
         animateProgress(1f, 250L)
     }
 
-    fun setPressed(value: Boolean) {
+    override fun setPressed(value: Boolean) {
         pressed = value
         invalidate()
     }
